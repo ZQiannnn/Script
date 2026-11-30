@@ -1,0 +1,6 @@
+#!name=Reloc Anti-Snapback
+#!desc=Block Apple Wi-Fi location lookup so Reloc jumps beyond 15 km stick. Turn off for normal indoor positioning.
+
+[Rule]
+DOMAIN,gs-loc.apple.com,REJECT
+DOMAIN,gs-loc-cn.apple.com,REJECT
